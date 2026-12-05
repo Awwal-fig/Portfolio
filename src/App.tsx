@@ -14,6 +14,17 @@ type ProjectData = {
 
 const projects: ProjectData[] = [
   {
+    slug: "watchparty",
+    title: "WatchParty",
+    year: "2026",
+    href: "https://watchparty-neon.vercel.app",
+    intro: "Designed and built",
+    description:
+      "WatchParty lets friends watch a movie together from anywhere. The host picks a film on their laptop and streams it live to a private room of up to 10 people, with live chat and reactions, and nobody else needs to download anything. I designed it in Figma and built it with Next.js, Supabase and LiveKit, including host controls, reconnects and a mobile player.",
+    images: ["watchparty-home.png", "watchparty-create.png", "watchparty-mobile.png"],
+    widths: [160, 160, 160],
+  },
+  {
     slug: "barready",
     title: "Barready",
     year: "2026",
